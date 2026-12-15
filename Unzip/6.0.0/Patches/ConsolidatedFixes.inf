@@ -1,0 +1,22 @@
+ID
+    ConsolidatedFixes
+DATE
+    2019-12-03
+TITLE
+    Consolidated Fixes
+DESCRIPTION
+    Changes crc_i386.S, crypt.c, extract.c and other files.
+CATEGORY
+    Security
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3b58de5eed94f65b5cbb1e81271caceac2f423b4ee0ca460de955daaae46993e4633d09966561b1fcef3e44c77d6084601aa63d2f002ae714e59800657d33834
+CVES
+    CVE-2016-9844
+    CVE-2018-1000035
+    CVE-2018-18384
+ORDER
+    10
+STRIPLEVEL
+    1

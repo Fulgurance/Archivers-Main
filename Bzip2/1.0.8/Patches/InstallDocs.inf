@@ -1,0 +1,16 @@
+ID
+    InstallDocs
+DATE
+    2007-01-31
+TITLE
+    Installs pre-formatted documentation
+DESCRIPTION
+    Installs pre-formatted documentation
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    77dc32bab57cef0b0a671f9db5fd36e8d0bbedd28eca9c644ad77f5ec7e32d63dfff1f90b297afc4cb12134ab052da0872c5f679e264e9cdc3f2545d72dbadc7
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,14 @@
+ID
+    Gcc15
+TITLE
+    Gcc15
+DESCRIPTION
+    Changes src/extern.h, src/global.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b134b704edd0c892e3345bc9c4276ae152ff69ff7a107d79bab9cd3d0cc36e8368be0b1746a924740ee5f3cdde95f067bd5e5f583c63e4cae0c62e6d37ca9292
+ORDER
+    10
+STRIPLEVEL
+    1
