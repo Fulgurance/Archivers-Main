@@ -1,0 +1,56 @@
+VULNERABILITIES
+    ENTRY
+        ID
+            CVE-2016-9844
+        TITLE
+            ZipInfo buffer overflow while displaying extra fields
+        SEVERITY
+            medium
+        SCORE
+            4.0
+        DATE
+            2017-01-18
+        REFERENCEURL
+            https://ubuntu.com/security/CVE-2016-9844
+        AFFECTEDVERSIONS
+            6.0.0
+        REQUIREDPATCHES
+            ConsolidatedFixes
+        PATCHCHECKSUMS
+            3b58de5eed94f65b5cbb1e81271caceac2f423b4ee0ca460de955daaae46993e4633d09966561b1fcef3e44c77d6084601aa63d2f002ae714e59800657d33834
+    ENTRY
+        ID
+            CVE-2018-1000035
+        TITLE
+            UnZip out-of-bounds write when processing an archive
+        SEVERITY
+            high
+        SCORE
+            7.8
+        REFERENCEURL
+            https://ubuntu.com/security/CVE-2018-1000035
+        AFFECTEDVERSIONS
+            6.0.0
+        REQUIREDPATCHES
+            ConsolidatedFixes
+        PATCHCHECKSUMS
+            3b58de5eed94f65b5cbb1e81271caceac2f423b4ee0ca460de955daaae46993e4633d09966561b1fcef3e44c77d6084601aa63d2f002ae714e59800657d33834
+    ENTRY
+        ID
+            CVE-2018-18384
+        TITLE
+            Archive listing buffer overflow in UnZip
+        SEVERITY
+            medium
+        SCORE
+            5.5
+        DATE
+            2018-10-16
+        REFERENCEURL
+            https://ubuntu.com/security/CVE-2018-18384
+        AFFECTEDVERSIONS
+            6.0.0
+        REQUIREDPATCHES
+            ConsolidatedFixes
+        PATCHCHECKSUMS
+            3b58de5eed94f65b5cbb1e81271caceac2f423b4ee0ca460de955daaae46993e4633d09966561b1fcef3e44c77d6084601aa63d2f002ae714e59800657d33834
