@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         if option("Pass1")
             configureSource(arguments:  "--prefix=/usr                                                  \
-                                        --host=#{Ism.settings.chrootSystemTarget}                             \
+                                        --host=#{chrootSystemTarget}                             \
                                         --build=$(build-aux/config.guess)                               \
                                         --disable-static                                                \
                                         --disable-doc",
@@ -27,11 +27,11 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:   "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:   "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
         if option("Pass1")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/liblzma.la")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/liblzma.la")
         end
     end
 

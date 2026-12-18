@@ -10,10 +10,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
 
         moveFile(   "#{mainWorkDirectoryPath}unrar",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/unrar")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/unrar")
     end
 
 end

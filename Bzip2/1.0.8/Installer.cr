@@ -27,29 +27,29 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "PREFIX=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr install",
+        makeSource( arguments:  "PREFIX=#{builtSoftwareDirectoryPath}#{rootPath}/usr install",
                     path:       buildDirectoryPath)
 
         copyFile(   "#{buildDirectoryPath}/libbz2.so.*",
-                    "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr/lib")
+                    "#{builtSoftwareDirectoryPath}/#{rootPath}/usr/lib")
 
         copyFile(   "#{buildDirectoryPath}/bzip2-shared",
-                    "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr/bin/bzip2")
+                    "#{builtSoftwareDirectoryPath}/#{rootPath}/usr/bin/bzip2")
 
-        deleteFile("#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr/lib/libbz2.a")
-        deleteFile("#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr/bin/bzcat")
-        deleteFile("#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr/bin/bunzip2")
+        deleteFile("#{builtSoftwareDirectoryPath}/#{rootPath}/usr/lib/libbz2.a")
+        deleteFile("#{builtSoftwareDirectoryPath}/#{rootPath}/usr/bin/bzcat")
+        deleteFile("#{builtSoftwareDirectoryPath}/#{rootPath}/usr/bin/bunzip2")
 
         makeLink(   target: "libbz2.so.1.0.8",
-                    path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libbz2.so",
+                    path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libbz2.so",
                     type:   :symbolicLink)
 
         makeLink(   target: "bzip2",
-                    path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/bzcat",
+                    path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/bzcat",
                     type:   :symbolicLinkByOverwrite)
 
         makeLink(   target: "bzip2",
-                    path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/bunzip2",
+                    path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/bunzip2",
                     type:   :symbolicLinkByOverwrite)
     end
 
