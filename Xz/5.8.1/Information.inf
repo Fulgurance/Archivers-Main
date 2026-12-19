@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://tukaani.org/xz
 DEPENDENCIES
-        @Components-Main:C-Library>=0.2.0
+    @Components-Main:C-Library>=0.2.0
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/facebook/zstd
 DEPENDENCIES
-        @Archivers-Main:Xz>=5.4.4
+    @Archivers-Main:Xz>=5.4.4
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support
