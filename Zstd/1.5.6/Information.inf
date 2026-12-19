@@ -12,20 +12,13 @@ WEBSITE
     https://github.com/facebook/zstd
 DEPENDENCIES
         @Archivers-Main:Xz>=5.4.4
-KERNELDEPENDENCIES
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support
-    dependencies:
     kernelDependencies:
         CONFIG_IA32_EMULATION
 
     name: x32Bits
     description: Enable x32 bits support
-    dependencies:
     kernelDependencies:
         CONFIG_X86_X32
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
