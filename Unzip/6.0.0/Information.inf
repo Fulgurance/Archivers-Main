@@ -1,5 +1,3 @@
-PORT
-    Archivers-Main
 NAME
     Unzip
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Subset of ZIP Project to unpack Zip archives
+    Extracts selected files from ZIP archives and checks their integrity before use.
 WEBSITE
     https://sourceforge.net/projects/infozip/
 DEPENDENCIES

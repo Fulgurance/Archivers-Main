@@ -1,5 +1,3 @@
-PORT
-    Archivers-Main
 NAME
     Zstd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Fast compression algorithm providing high compression ratios
+    Compresses data with Zstandard and lets users trade compression speed for file size.
 WEBSITE
     https://github.com/facebook/zstd
 DEPENDENCIES

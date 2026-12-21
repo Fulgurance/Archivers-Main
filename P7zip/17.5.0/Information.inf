@@ -1,5 +1,3 @@
-PORT
-    Archivers-Main
 NAME
     P7zip
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    New p7zip fork with additional codecs and improvements
+    Creates and extracts 7-Zip archives and reads several other compressed file formats.
 WEBSITE
     https://github.com/p7zip-project/p7zip
 DEPENDENCIES

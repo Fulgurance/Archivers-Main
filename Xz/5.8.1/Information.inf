@@ -1,5 +1,3 @@
-PORT
-    Archivers-Main
 NAME
     Xz
 VERSION
@@ -7,11 +5,11 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Data compression software with a high compression ratio
+    Compresses and decompresses XZ and LZMA streams with adjustable memory limits.
 WEBSITE
     https://tukaani.org/xz
 DEPENDENCIES
-    @Components-Main:C-Library>=0.2.0
+    Component:C-Library
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support
