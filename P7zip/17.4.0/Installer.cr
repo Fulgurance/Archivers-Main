@@ -3,11 +3,11 @@ class Target < ISM::Software
     def prepare
         super
 
-        fileDeleteLine("#{buildDirectoryPath}/install.sh",162)
-        fileDeleteLine("#{buildDirectoryPath}/install.sh",162)
-        fileDeleteLine("#{buildDirectoryPath}/install.sh",162)
+        deleteFileLine(path: "#{buildPath}/install.sh",lineNumber: 162)
+        deleteFileLine(path: "#{buildPath}/install.sh",lineNumber: 162)
+        deleteFileLine(path: "#{buildPath}/install.sh",lineNumber: 162)
 
-        fileReplaceTextAtLineNumber(path:       "#{buildDirectoryPath}CPP/7zip/Common/StreamObjects.cpp",
+        replaceFileTextAtLine(path:       "#{buildPath}CPP/7zip/Common/StreamObjects.cpp",
                                     text:       "return E_FAIL;",
                                     newText:    "if(_buffer == nullptr || _size == _pos) return E_FAIL;\nreturn E_FAIL;",
                                     lineNumber: 161)
@@ -16,15 +16,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "all3",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "all3",
+                    path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DEST_DIR=#{builtSoftwareDirectoryPath}#{rootPath} DEST_HOME=/usr DEST_MAN=/usr/share/man DEST_SHARE_DOC=/usr/share/doc/#{versionName} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DEST_DIR=#{stagedPath} DEST_HOME=/usr DEST_MAN=/usr/share/man DEST_SHARE_DOC=/usr/share/doc/#{versionName} install",
+                    path:       buildPath)
     end
 
 end

@@ -3,15 +3,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "all3",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "all3",
+                    path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DEST_DIR=#{builtSoftwareDirectoryPath}#{rootPath} DEST_HOME=/usr DEST_MAN=/usr/share/man DEST_SHARE_DOC=/usr/share/doc/#{versionName} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DEST_DIR=#{stagedPath} DEST_HOME=/usr DEST_MAN=/usr/share/man DEST_SHARE_DOC=/usr/share/doc/#{versionName} install",
+                    path:       buildPath)
     end
 
 end

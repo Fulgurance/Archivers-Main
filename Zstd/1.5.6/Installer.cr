@@ -3,17 +3,17 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "prefix=/usr",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "prefix=/usr",
+                    path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "prefix=/usr DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "prefix=/usr DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libzstd.a")
+        deleteFile(path: "#{stagedPath}/usr/lib/libzstd.a")
     end
 
 end

@@ -3,17 +3,17 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "-f makefile",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "-f makefile",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        createDirectory(path: "#{stagedPath}/usr/bin")
 
-        moveFile(   "#{mainWorkDirectoryPath}unrar",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/unrar")
+        moveFile(   path: "#{sourcePath}/unrar",
+                    newPath: "#{stagedPath}/usr/bin/unrar")
     end
 
 end
