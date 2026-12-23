@@ -4,17 +4,19 @@ class Target < ISM::Software
         super
 
         if option(name: "Pass1")
-            runConfigureCommand(arguments:  "--prefix=/usr                                                  \
-                                        --host=#{chrootSystemTarget}                             \
-                                        --build=#{getLocalToolOutput(name: "ConfigGuess")}                               \
-                                        --disable-static                                                \
-                                        --disable-doc",
-                            path:       buildPath)
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr                                                  \
+                                     --host=#{chrootSystemTarget}                             \
+                                     --build=#{getLocalToolOutput(name: "ConfigGuess")}                               \
+                                     --disable-static                                                \
+                                     --disable-doc",
+                         path: buildPath)
         else
-            runConfigureCommand(arguments:  "--prefix=/usr                          \
-                                        --disable-static                        \
-                                        --disable-doc",
-                            path:       buildPath)
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr                          \
+                                     --disable-static                        \
+                                     --disable-doc",
+                         path: buildPath)
         end
     end
 

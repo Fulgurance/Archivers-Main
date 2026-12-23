@@ -27,10 +27,22 @@ OPTIONS
     dependencies:
         @Utilities-Main:Sed>=4.9.0(Pass1)
 ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
     name: ConfigGuess
     type: Script
     location: Source
     path: build-aux/config.guess
     checksum: 9ce0fc86db582aa7977c03c88da941871d006df3f4cac91bde3d14a49862e5591d0f7d7c7a7b6a503e4a907accf82b215a0825228eb2e2e355d89806208f9597
     passes: Pass1
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --host=${chrootSystemTarget} --build=${triplet}
+    phases: Configure
+    tool: Configure
+    sequence: --prefix=/usr
     phases: Configure
