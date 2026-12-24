@@ -1,7 +1,7 @@
 NAME
     Tar
 VERSION
-    1.35.0
+    1.35
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -19,13 +19,13 @@ DEPENDENCIES
     @ProgrammingTools-Main:Bison>=3.8.2
     @Utilities-Main:Coreutils>=9.3.0
     @Utilities-Main:Gettext>=0.22.5
-    @Utilities-Main:Grep>=3.11.0
-    @Utilities-Main:Sed>=4.9.0
+    @Utilities-Main:Grep>=3.11
+    @Utilities-Main:Sed>=4.9
 OPTIONS
     name: Pass1
     description: Enable the phase 1 of the cross toolchain building
     dependencies:
-        @Utilities-Main:Sed>=4.9.0(Pass1)
+        @Utilities-Main:Sed>=4.9(Pass1)
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

@@ -1,7 +1,7 @@
 NAME
     Gzip
 VERSION
-    1.14.0
+    1.13
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -14,13 +14,13 @@ DEPENDENCIES
     @ProgrammingTools-Main:Gcc>=14.2.0
     Component:C-Library
     @Utilities-Main:Coreutils>=9.3.0
-    @Utilities-Main:Grep>=3.11.0
-    @Utilities-Main:Sed>=4.9.0
+    @Utilities-Main:Grep>=3.11
+    @Utilities-Main:Sed>=4.9
 OPTIONS
     name: Pass1
     description: Enable the phase 1 of the cross toolchain building
     dependencies:
-        @Utilities-Main:Grep>=3.11.0(Pass1)
+        @Utilities-Main:Grep>=3.11(Pass1)
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
