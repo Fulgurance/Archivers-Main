@@ -4,4 +4,6 @@ VERSIONS
     name: Main
     releases:
         17.4.0
+        17.04
         17.5.0
+        17.05
